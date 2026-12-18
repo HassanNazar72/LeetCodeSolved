@@ -20,7 +20,7 @@
 | 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Medium | Solved | 2 | javascript | 2026-01-25 |
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 4 | javascript | 2026-04-08 |
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 9 | javascript, python3 | 2025-12-02 |
-| 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 2 | javascript | 2026-01-16 |
+| 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 3 | javascript, python3 | 2026-01-16 |
 | 268 | [Missing Number](../Array/0268-missing-number/README.md) | Easy | Solved | 1 | javascript | 2025-12-04 |
 | 347 | [Top K Frequent Elements](../Array/0347-top-k-frequent-elements/README.md) | Medium | Solved | 4 | javascript, python3 | 2026-01-10 |
 | 349 | [Intersection of Two Arrays](../Array/0349-intersection-of-two-arrays/README.md) | Easy | Solved | 1 | javascript | 2025-12-16 |

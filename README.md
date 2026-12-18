@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 43 | 42 | 1 | 31 | 11 | 0 | 2026-11-06 |
+| 43 | 42 | 1 | 31 | 11 | 0 | 2026-12-17 |
 
 ## Topics
 
@@ -29,6 +29,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-17 | [238. Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | Accepted | python3 |
 | 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
 | 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
 | 2026-11-06 | [451. Sort Characters By Frequency](Hash-Table/0451-sort-characters-by-frequency/README.md) | Accepted | python3 |
@@ -43,12 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-10-29 | [217. Contains Duplicate](Array/0217-contains-duplicate/README.md) | Accepted | python3 |
 | 2026-10-29 | [58. Length of Last Word](String/0058-length-of-last-word/README.md) | Accepted | python3 |
 | 2026-10-02 | [121. Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | Accepted | python3 |
-| 2026-10-02 | [680. Valid Palindrome II](Two-Pointers/0680-valid-palindrome-ii/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
+| 2026-12 | 0 | 1 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -81,7 +82,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 128 | [Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-01-25 | 2026-01-25 |
 | 167 | [Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2026-04-08 | 2026-04-08 |
 | 217 | [Contains Duplicate](Array/0217-contains-duplicate/README.md) | [Array](Array/README.md) | Easy | Solved | 9 | 2025-12-02 | 2025-12-02 |
-| 238 | [Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | [Array](Array/README.md) | Medium | Solved | 2 | 2026-01-16 | 2026-01-16 |
+| 238 | [Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-16 | 2026-01-16 |
 | 242 | [Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 3 | 2025-12-02 | 2025-12-02 |
 | 268 | [Missing Number](Array/0268-missing-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-04 | 2025-12-04 |
 | 344 | [Reverse String](Two-Pointers/0344-reverse-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 2 | 2025-11-30 | 2025-11-30 |

@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 2 | 2026-01-16 | 2026-01-16 |
+| Medium | Solved | 3 | 2026-01-16 | 2026-01-16 |
 
 **Topics:** Array, Prefix Sum
 
@@ -13,11 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 8 ms | 69.6 MB | 2026-01-16 |
+| [python3](solution.py) | Accepted | 18 ms | 25.2 MB | 2026-12-17 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | Accepted | python3 | 18 ms | 25.2 MB |
 | 2026-01-16 | Accepted | javascript | 8 ms | 69.6 MB |
 | 2026-01-16 | Time Limit Exceeded | javascript | - | - |
 

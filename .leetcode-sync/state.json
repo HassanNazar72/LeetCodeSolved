@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2190492487,
+  "synced_through": 2219413937,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -582,14 +582,16 @@
       "topic": "Array",
       "dir": "Array/0238-product-of-array-except-self",
       "first_attempt_at": 1768589962,
-      "last_attempt_at": 1768590082,
+      "last_attempt_at": 1797536721,
       "solved_at": 1768590082,
       "languages": {
-        "javascript": {"file":"solution.js","id":1887138416,"status":"Accepted","lang":"javascript","timestamp":1768590082,"runtime":"8 ms","memory":"69.6 MB"}
+        "javascript": {"file":"solution.js","id":1887138416,"status":"Accepted","lang":"javascript","timestamp":1768590082,"runtime":"8 ms","memory":"69.6 MB"},
+        "python3": {"file":"solution.py","id":2219413937,"status":"Accepted","lang":"python3","timestamp":1797536721,"runtime":"18 ms","memory":"25.2 MB"}
       },
       "submissions": [
         {"id":1887136928,"status":"Time Limit Exceeded","lang":"javascript","timestamp":1768589962,"runtime":null,"memory":null},
-        {"id":1887138416,"status":"Accepted","lang":"javascript","timestamp":1768590082,"runtime":"8 ms","memory":"69.6 MB"}
+        {"id":1887138416,"status":"Accepted","lang":"javascript","timestamp":1768590082,"runtime":"8 ms","memory":"69.6 MB"},
+        {"id":2219413937,"status":"Accepted","lang":"python3","timestamp":1797536721,"runtime":"18 ms","memory":"25.2 MB"}
       ]
     },
     "valid-sudoku": {
