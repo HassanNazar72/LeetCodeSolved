@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 4 | 2026-01-15 | 2026-01-15 |
+| Easy | Solved | 6 | 2026-01-15 | 2026-01-15 |
 
 **Topics:** Two Pointers, String
 
@@ -13,12 +13,14 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 8 ms | 57.9 MB | 2026-04-06 |
-| [python3](solution.py) | Accepted | 11 ms | 20.8 MB | 2026-10-02 |
+| [python3](solution.py) | Accepted | 23 ms | 19.5 MB | 2026-12-20 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | Accepted | python3 | 23 ms | 19.5 MB |
+| 2026-12-20 | Accepted | python3 | - | - |
 | 2026-10-02 | Accepted | python3 | 11 ms | 20.8 MB |
 | 2026-04-06 | Accepted | javascript | 8 ms | 57.9 MB |
 | 2026-01-25 | Accepted | javascript | - | - |

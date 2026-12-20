@@ -1,18 +1,23 @@
-import re
+
 
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        count = 0
-        lower = s.lower()
-        result = re.sub(r'[^a-z0-9]', '', lower)
-        n = len(result)
+        left = 0
+        right = len(s)-1
+        while left < right:
+            while left < right and not self.checkalphanumeric(s[left]):
+                left +=1
+            while right > left and not self.checkalphanumeric(s[right]):
+                right -=1
+            if s[left].lower()!= s[right].lower():
+                return False
+            left +=1
+            right -=1
+        
+        return True
 
-        for i in range(n):
-            if result[i] == result[n - 1 - i]:
-                count += 1
-
-        if count == n:
-            return True
-        else:
-            return False
+    def checkalphanumeric(self,c):
+        return (ord('A') <= ord(c) <= ord('Z') or   # Is c an uppercase letter (65–90)?
+        ord('a') <= ord(c) <= ord('z') or   # OR a lowercase letter (97–122)?
+        ord('0') <= ord(c) <= ord('9'))     # OR a digit (48–57)?
 

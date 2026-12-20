@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2219413937,
+  "synced_through": 2221030950,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -560,17 +560,19 @@
       "topic": "Two Pointers",
       "dir": "Two-Pointers/0125-valid-palindrome",
       "first_attempt_at": 1768504121,
-      "last_attempt_at": 1790973093,
+      "last_attempt_at": 1797750644,
       "solved_at": 1768504121,
       "languages": {
         "javascript": {"file":"solution.js","id":1970956942,"status":"Accepted","lang":"javascript","timestamp":1775505658,"runtime":"8 ms","memory":"57.9 MB"},
-        "python3": {"file":"solution.py","id":2160545958,"status":"Accepted","lang":"python3","timestamp":1790973093,"runtime":"11 ms","memory":"20.8 MB"}
+        "python3": {"file":"solution.py","id":2221030950,"status":"Accepted","lang":"python3","timestamp":1797750644,"runtime":"23 ms","memory":"19.5 MB"}
       },
       "submissions": [
         {"id":1886171824,"status":"Accepted","lang":"javascript","timestamp":1768504121,"runtime":null,"memory":null},
         {"id":1896814766,"status":"Accepted","lang":"javascript","timestamp":1769365831,"runtime":null,"memory":null},
         {"id":1970956942,"status":"Accepted","lang":"javascript","timestamp":1775505658,"runtime":"8 ms","memory":"57.9 MB"},
-        {"id":2160545958,"status":"Accepted","lang":"python3","timestamp":1790973093,"runtime":"11 ms","memory":"20.8 MB"}
+        {"id":2160545958,"status":"Accepted","lang":"python3","timestamp":1790973093,"runtime":"11 ms","memory":"20.8 MB"},
+        {"id":2221022347,"status":"Accepted","lang":"python3","timestamp":1797749659,"runtime":null,"memory":null},
+        {"id":2221030950,"status":"Accepted","lang":"python3","timestamp":1797750644,"runtime":"23 ms","memory":"19.5 MB"}
       ]
     },
     "product-of-array-except-self": {
