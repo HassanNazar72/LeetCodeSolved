@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 22 | 1 | 16 | 7 | 0 |
+| 24 | 23 | 1 | 17 | 7 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | 977 | [Squares of a Sorted Array](../Array/0977-squares-of-a-sorted-array/README.md) | Easy | Solved | 7 | javascript | 2026-04-07 |
 | 1051 | [Height Checker](../Array/1051-height-checker/README.md) | Easy | Solved | 3 | javascript | 2025-12-17 |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](../Array/1365-how-many-numbers-are-smaller-than-the-current-number/README.md) | Easy | Solved | 1 | javascript | 2025-12-14 |
+| 1464 | [Maximum Product of Two Elements in an Array](../Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Easy | Solved | 1 | python3 | 2026-12-20 |
 | 1528 | [Shuffle String](../Array/1528-shuffle-string/README.md) | Easy | Solved | 1 | javascript | 2025-12-01 |
 | 2824 | [Count Pairs Whose Sum is Less than Target](../Array/2824-count-pairs-whose-sum-is-less-than-target/README.md) | Easy | Attempted | 1 | javascript | - |
 | 3467 | [Transform Array by Parity](../Array/3467-transform-array-by-parity/README.md) | Easy | Solved | 1 | javascript | 2025-12-14 |

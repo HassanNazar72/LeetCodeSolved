@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 43 | 42 | 1 | 31 | 11 | 0 | 2026-12-20 |
+| 44 | 43 | 1 | 32 | 11 | 0 | 2026-12-20 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 23 | 22 | 1 | 16 | 7 | 0 |
+| [Array](Array/README.md) | 24 | 23 | 1 | 17 | 7 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
 | [Math](Math/README.md) | 2 | 2 | 0 | 2 | 0 | 0 |
@@ -29,6 +29,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-20 | [1464. Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Accepted | python3 |
 | 2026-12-20 | [20. Valid Parentheses](String/0020-valid-parentheses/README.md) | Accepted | python3 |
 | 2026-12-20 | [125. Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | Accepted | python3 |
 | 2026-12-20 | [125. Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | Accepted | python3 |
@@ -43,13 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-06 | [347. Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | Runtime Error | python3 |
 | 2026-11-05 | [49. Group Anagrams](Array/0049-group-anagrams/README.md) | Accepted | python3 |
 | 2026-11-05 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
-| 2026-11-05 | [242. Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 0 | 4 |
+| 2026-12 | 1 | 5 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -101,6 +101,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 977 | [Squares of a Sorted Array](Array/0977-squares-of-a-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 7 | 2026-04-07 | 2026-04-07 |
 | 1051 | [Height Checker](Array/1051-height-checker/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2025-12-17 | 2025-12-17 |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](Array/1365-how-many-numbers-are-smaller-than-the-current-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-14 | 2025-12-14 |
+| 1464 | [Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-20 | 2026-12-20 |
 | 1528 | [Shuffle String](Array/1528-shuffle-string/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-01 | 2025-12-01 |
 | 2667 | [Create Hello World Function](Other/2667-create-hello-world-function/README.md) | [Other](Other/README.md) | Easy | Solved | 1 | 2025-12-24 | 2025-12-24 |
 | 2716 | [Minimize String Length](Hash-Table/2716-minimize-string-length/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-12-05 | 2025-12-05 |

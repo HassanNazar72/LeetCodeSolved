@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2221052299,
+  "synced_through": 2221401293,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -860,6 +860,24 @@
       "submissions": [
         {"id":2190485270,"status":"Accepted","lang":"python3","timestamp":1793941164,"runtime":null,"memory":null},
         {"id":2190492487,"status":"Accepted","lang":"python3","timestamp":1793942112,"runtime":"0 ms","memory":"19.2 MB"}
+      ]
+    },
+    "maximum-product-of-two-elements-in-an-array": {
+      "id": "1464",
+      "title": "Maximum Product of Two Elements in an Array",
+      "slug": "maximum-product-of-two-elements-in-an-array",
+      "difficulty": "Easy",
+      "tags": ["Array","Sorting","Heap (Priority Queue)"],
+      "topic": "Array",
+      "dir": "Array/1464-maximum-product-of-two-elements-in-an-array",
+      "first_attempt_at": 1797792079,
+      "last_attempt_at": 1797792079,
+      "solved_at": 1797792079,
+      "languages": {
+        "python3": {"file":"solution.py","id":2221401293,"status":"Accepted","lang":"python3","timestamp":1797792079,"runtime":"0 ms","memory":"19.1 MB"}
+      },
+      "submissions": [
+        {"id":2221401293,"status":"Accepted","lang":"python3","timestamp":1797792079,"runtime":"0 ms","memory":"19.1 MB"}
       ]
     }
   }
