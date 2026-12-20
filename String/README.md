@@ -8,7 +8,7 @@
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
-| 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | Easy | Solved | 1 | javascript | 2025-12-22 |
+| 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | Easy | Solved | 2 | javascript, python3 | 2025-12-22 |
 | 58 | [Length of Last Word](../String/0058-length-of-last-word/README.md) | Easy | Solved | 3 | javascript, python3 | 2025-12-04 |
 
 ## Also tagged String

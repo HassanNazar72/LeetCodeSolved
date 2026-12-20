@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2025-12-22 | 2025-12-22 |
+| Easy | Solved | 2 | 2025-12-22 | 2025-12-22 |
 
 **Topics:** String, Stack, Bracket Sequences
 
@@ -13,11 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 4 ms | 54.8 MB | 2025-12-22 |
+| [python3](solution.py) | Accepted | 0 ms | 19.2 MB | 2026-12-20 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | Accepted | python3 | 0 ms | 19.2 MB |
 | 2025-12-22 | Accepted | javascript | 4 ms | 54.8 MB |
 
 ## Problem

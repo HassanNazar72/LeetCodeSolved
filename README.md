@@ -29,6 +29,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-20 | [20. Valid Parentheses](String/0020-valid-parentheses/README.md) | Accepted | python3 |
 | 2026-12-20 | [125. Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | Accepted | python3 |
 | 2026-12-20 | [125. Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | Accepted | python3 |
 | 2026-12-17 | [238. Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | Accepted | python3 |
@@ -43,13 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-05 | [49. Group Anagrams](Array/0049-group-anagrams/README.md) | Accepted | python3 |
 | 2026-11-05 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
 | 2026-11-05 | [242. Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | Accepted | python3 |
-| 2026-10-29 | [217. Contains Duplicate](Array/0217-contains-duplicate/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 0 | 3 |
+| 2026-12 | 0 | 4 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -69,7 +69,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 13 | [Roman to Integer](Hash-Table/0013-roman-to-integer/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-11-30 | 2025-11-30 |
 | 14 | [Longest Common Prefix](Array/0014-longest-common-prefix/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-09 | 2025-12-09 |
 | 15 | [3Sum](Array/0015-3sum/README.md) | [Array](Array/README.md) | Medium | Solved | 8 | 2026-04-08 | 2026-04-08 |
-| 20 | [Valid Parentheses](String/0020-valid-parentheses/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2025-12-22 | 2025-12-22 |
+| 20 | [Valid Parentheses](String/0020-valid-parentheses/README.md) | [String](String/README.md) | Easy | Solved | 2 | 2025-12-22 | 2025-12-22 |
 | 26 | [Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-07 | 2026-01-07 |
 | 27 | [Remove Element](Array/0027-remove-element/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-08 | 2026-01-08 |
 | 28 | [Find the Index of the First Occurrence in a String](Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2025-12-05 | 2025-12-05 |

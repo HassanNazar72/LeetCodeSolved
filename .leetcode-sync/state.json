@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2221030950,
+  "synced_through": 2221052299,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -448,13 +448,15 @@
       "topic": "String",
       "dir": "String/0020-valid-parentheses",
       "first_attempt_at": 1766444119,
-      "last_attempt_at": 1766444119,
+      "last_attempt_at": 1797753268,
       "solved_at": 1766444119,
       "languages": {
-        "javascript": {"file":"solution.js","id":1862814131,"status":"Accepted","lang":"javascript","timestamp":1766444119,"runtime":"4 ms","memory":"54.8 MB"}
+        "javascript": {"file":"solution.js","id":1862814131,"status":"Accepted","lang":"javascript","timestamp":1766444119,"runtime":"4 ms","memory":"54.8 MB"},
+        "python3": {"file":"solution.py","id":2221052299,"status":"Accepted","lang":"python3","timestamp":1797753268,"runtime":"0 ms","memory":"19.2 MB"}
       },
       "submissions": [
-        {"id":1862814131,"status":"Accepted","lang":"javascript","timestamp":1766444119,"runtime":"4 ms","memory":"54.8 MB"}
+        {"id":1862814131,"status":"Accepted","lang":"javascript","timestamp":1766444119,"runtime":"4 ms","memory":"54.8 MB"},
+        {"id":2221052299,"status":"Accepted","lang":"python3","timestamp":1797753268,"runtime":"0 ms","memory":"19.2 MB"}
       ]
     },
     "create-hello-world-function": {
