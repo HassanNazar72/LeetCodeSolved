@@ -29,6 +29,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-22 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [167. Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Accepted | python3 |
 | 2026-12-20 | [128. Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | Restrictions Failed | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Accepted | python3 |
@@ -43,13 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
 | 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
 | 2026-11-06 | [451. Sort Characters By Frequency](Hash-Table/0451-sort-characters-by-frequency/README.md) | Accepted | python3 |
-| 2026-11-06 | [387. First Unique Character in a String](Hash-Table/0387-first-unique-character-in-a-string/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 1 | 11 |
+| 2026-12 | 1 | 12 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -63,7 +63,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | # | Problem | Topic | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Two Sum](Array/0001-two-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 13 | 2024-06-19 | 2024-06-19 |
+| 1 | [Two Sum](Array/0001-two-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 14 | 2024-06-19 | 2024-06-19 |
 | 3 | [Longest Substring Without Repeating Characters](Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-04-06 | 2026-04-06 |
 | 9 | [Palindrome Number](Math/0009-palindrome-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-01-14 | 2026-01-14 |
 | 13 | [Roman to Integer](Hash-Table/0013-roman-to-integer/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-11-30 | 2025-11-30 |

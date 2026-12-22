@@ -8,7 +8,7 @@
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Two Sum](../Array/0001-two-sum/README.md) | Easy | Solved | 13 | javascript, python3 | 2024-06-19 |
+| 1 | [Two Sum](../Array/0001-two-sum/README.md) | Easy | Solved | 14 | javascript, python3 | 2024-06-19 |
 | 14 | [Longest Common Prefix](../Array/0014-longest-common-prefix/README.md) | Easy | Solved | 1 | javascript | 2025-12-09 |
 | 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 8 | javascript | 2026-04-08 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 1 | javascript | 2026-01-07 |
