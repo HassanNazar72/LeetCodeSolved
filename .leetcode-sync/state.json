@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2221401293,
+  "synced_through": 2221471603,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -607,14 +607,19 @@
       "topic": "Array",
       "dir": "Array/0036-valid-sudoku",
       "first_attempt_at": 1769293729,
-      "last_attempt_at": 1769294342,
+      "last_attempt_at": 1797807238,
       "solved_at": 1769293729,
       "languages": {
-        "javascript": {"file":"solution.js","id":1895798047,"status":"Accepted","lang":"javascript","timestamp":1769294342,"runtime":"8 ms","memory":"57.4 MB"}
+        "javascript": {"file":"solution.js","id":1895798047,"status":"Accepted","lang":"javascript","timestamp":1769294342,"runtime":"8 ms","memory":"57.4 MB"},
+        "python3": {"file":"solution.py","id":2221466364,"status":"Accepted","lang":"python3","timestamp":1797807238,"runtime":"2 ms","memory":"19.2 MB"}
       },
       "submissions": [
         {"id":1895793764,"status":"Accepted","lang":"javascript","timestamp":1769293729,"runtime":null,"memory":null},
-        {"id":1895798047,"status":"Accepted","lang":"javascript","timestamp":1769294342,"runtime":"8 ms","memory":"57.4 MB"}
+        {"id":1895798047,"status":"Accepted","lang":"javascript","timestamp":1769294342,"runtime":"8 ms","memory":"57.4 MB"},
+        {"id":2221466200,"status":"Runtime Error","lang":"python3","timestamp":1797807177,"runtime":null,"memory":null},
+        {"id":2221466299,"status":"Runtime Error","lang":"python3","timestamp":1797807212,"runtime":null,"memory":null},
+        {"id":2221466326,"status":"Wrong Answer","lang":"python3","timestamp":1797807222,"runtime":null,"memory":null},
+        {"id":2221466364,"status":"Accepted","lang":"python3","timestamp":1797807238,"runtime":"2 ms","memory":"19.2 MB"}
       ]
     },
     "longest-consecutive-sequence": {
@@ -626,14 +631,16 @@
       "topic": "Array",
       "dir": "Array/0128-longest-consecutive-sequence",
       "first_attempt_at": 1769363719,
-      "last_attempt_at": 1769365577,
+      "last_attempt_at": 1797809344,
       "solved_at": 1769363719,
       "languages": {
-        "javascript": {"file":"solution.js","id":1896810275,"status":"Accepted","lang":"javascript","timestamp":1769365577,"runtime":"38 ms","memory":"80.9 MB"}
+        "javascript": {"file":"solution.js","id":1896810275,"status":"Accepted","lang":"javascript","timestamp":1769365577,"runtime":"38 ms","memory":"80.9 MB"},
+        "python3": {"file":"solution.py","id":2221471603,"status":"Restrictions Failed","lang":"python3","timestamp":1797809344,"runtime":null,"memory":null}
       },
       "submissions": [
         {"id":1896776452,"status":"Accepted","lang":"javascript","timestamp":1769363719,"runtime":null,"memory":null},
-        {"id":1896810275,"status":"Accepted","lang":"javascript","timestamp":1769365577,"runtime":"38 ms","memory":"80.9 MB"}
+        {"id":1896810275,"status":"Accepted","lang":"javascript","timestamp":1769365577,"runtime":"38 ms","memory":"80.9 MB"},
+        {"id":2221471603,"status":"Restrictions Failed","lang":"python3","timestamp":1797809344,"runtime":null,"memory":null}
       ]
     },
     "merge-sorted-array": {

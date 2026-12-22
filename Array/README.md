@@ -13,11 +13,11 @@
 | 15 | [3Sum](../Array/0015-3sum/README.md) | Medium | Solved | 8 | javascript | 2026-04-08 |
 | 26 | [Remove Duplicates from Sorted Array](../Array/0026-remove-duplicates-from-sorted-array/README.md) | Easy | Solved | 1 | javascript | 2026-01-07 |
 | 27 | [Remove Element](../Array/0027-remove-element/README.md) | Easy | Solved | 1 | javascript | 2026-01-08 |
-| 36 | [Valid Sudoku](../Array/0036-valid-sudoku/README.md) | Medium | Solved | 2 | javascript | 2026-01-24 |
+| 36 | [Valid Sudoku](../Array/0036-valid-sudoku/README.md) | Medium | Solved | 6 | javascript, python3 | 2026-01-24 |
 | 49 | [Group Anagrams](../Array/0049-group-anagrams/README.md) | Medium | Solved | 6 | javascript, python3 | 2025-12-03 |
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 1 | javascript | 2026-01-28 |
 | 121 | [Best Time to Buy and Sell Stock](../Array/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Solved | 5 | javascript, python3 | 2026-04-08 |
-| 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Medium | Solved | 2 | javascript | 2026-01-25 |
+| 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Medium | Solved | 3 | javascript, python3 | 2026-01-25 |
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 4 | javascript | 2026-04-08 |
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 9 | javascript, python3 | 2025-12-02 |
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 3 | javascript, python3 | 2026-01-16 |

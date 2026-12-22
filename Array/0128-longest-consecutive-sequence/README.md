@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 2 | 2026-01-25 | 2026-01-25 |
+| Medium | Solved | 3 | 2026-01-25 | 2026-01-25 |
 
 **Topics:** Array, Hash Table, Union-Find
 
@@ -13,11 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 38 ms | 80.9 MB | 2026-01-25 |
+| [python3](solution.py) | Restrictions Failed | - | - | 2026-12-20 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | Restrictions Failed | python3 | - | - |
 | 2026-01-25 | Accepted | javascript | 38 ms | 80.9 MB |
 | 2026-01-25 | Accepted | javascript | - | - |
 

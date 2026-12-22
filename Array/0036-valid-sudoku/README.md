@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 2 | 2026-01-24 | 2026-01-24 |
+| Medium | Solved | 6 | 2026-01-24 | 2026-01-24 |
 
 **Topics:** Array, Hash Table, Matrix
 
@@ -13,11 +13,16 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 8 ms | 57.4 MB | 2026-01-24 |
+| [python3](solution.py) | Accepted | 2 ms | 19.2 MB | 2026-12-20 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | Accepted | python3 | 2 ms | 19.2 MB |
+| 2026-12-20 | Wrong Answer | python3 | - | - |
+| 2026-12-20 | Runtime Error | python3 | - | - |
+| 2026-12-20 | Runtime Error | python3 | - | - |
 | 2026-01-24 | Accepted | javascript | 8 ms | 57.4 MB |
 | 2026-01-24 | Accepted | javascript | - | - |
 
