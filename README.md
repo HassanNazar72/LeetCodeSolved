@@ -30,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
+| 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Restrictions Failed | python3 |
@@ -43,13 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
 | 2026-12-20 | [1464. Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Accepted | python3 |
 | 2026-12-20 | [20. Valid Parentheses](String/0020-valid-parentheses/README.md) | Accepted | python3 |
-| 2026-12-20 | [125. Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 2 | 17 |
+| 2026-12 | 2 | 18 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -85,7 +85,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 238 | [Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-16 | 2026-01-16 |
 | 242 | [Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 3 | 2025-12-02 | 2025-12-02 |
 | 268 | [Missing Number](Array/0268-missing-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-04 | 2025-12-04 |
-| 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 4 | 2026-12-22 | 2026-12-22 |
+| 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 5 | 2026-12-22 | 2026-12-22 |
 | 344 | [Reverse String](Two-Pointers/0344-reverse-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 2 | 2025-11-30 | 2025-11-30 |
 | 347 | [Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2026-01-10 | 2026-01-10 |
 | 349 | [Intersection of Two Arrays](Array/0349-intersection-of-two-arrays/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-16 | 2025-12-16 |

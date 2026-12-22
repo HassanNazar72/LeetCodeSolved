@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 4 | 2026-12-22 | 2026-12-22 |
+| Easy | Solved | 5 | 2026-12-22 | 2026-12-22 |
 
 **Topics:** Array, Two Pointers
 
@@ -12,12 +12,13 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [python3](solution.py) | Accepted | 9 ms | 20.3 MB | 2026-12-22 |
+| [python3](solution.py) | Accepted | 8 ms | 20.4 MB | 2026-12-22 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | Accepted | python3 | 8 ms | 20.4 MB |
 | 2026-12-22 | Accepted | python3 | 9 ms | 20.3 MB |
 | 2026-12-22 | Time Limit Exceeded | python3 | - | - |
 | 2026-12-22 | Time Limit Exceeded | python3 | - | - |

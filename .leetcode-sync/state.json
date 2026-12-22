@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2222901504,
+  "synced_through": 2222902154,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -901,16 +901,17 @@
       "topic": "Array",
       "dir": "Array/0283-move-zeroes",
       "first_attempt_at": 1797972317,
-      "last_attempt_at": 1797975500,
+      "last_attempt_at": 1797975689,
       "solved_at": 1797975500,
       "languages": {
-        "python3": {"file":"solution.py","id":2222901504,"status":"Accepted","lang":"python3","timestamp":1797975500,"runtime":"9 ms","memory":"20.3 MB"}
+        "python3": {"file":"solution.py","id":2222902154,"status":"Accepted","lang":"python3","timestamp":1797975689,"runtime":"8 ms","memory":"20.4 MB"}
       },
       "submissions": [
         {"id":2222888813,"status":"Restrictions Failed","lang":"python3","timestamp":1797972317,"runtime":null,"memory":null},
         {"id":2222901133,"status":"Time Limit Exceeded","lang":"python3","timestamp":1797975400,"runtime":null,"memory":null},
         {"id":2222901334,"status":"Time Limit Exceeded","lang":"python3","timestamp":1797975452,"runtime":null,"memory":null},
-        {"id":2222901504,"status":"Accepted","lang":"python3","timestamp":1797975500,"runtime":"9 ms","memory":"20.3 MB"}
+        {"id":2222901504,"status":"Accepted","lang":"python3","timestamp":1797975500,"runtime":"9 ms","memory":"20.3 MB"},
+        {"id":2222902154,"status":"Accepted","lang":"python3","timestamp":1797975689,"runtime":"8 ms","memory":"20.4 MB"}
       ]
     }
   }

@@ -22,7 +22,7 @@
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 9 | javascript, python3 | 2025-12-02 |
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 3 | javascript, python3 | 2026-01-16 |
 | 268 | [Missing Number](../Array/0268-missing-number/README.md) | Easy | Solved | 1 | javascript | 2025-12-04 |
-| 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 4 | python3 | 2026-12-22 |
+| 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 5 | python3 | 2026-12-22 |
 | 347 | [Top K Frequent Elements](../Array/0347-top-k-frequent-elements/README.md) | Medium | Solved | 4 | javascript, python3 | 2026-01-10 |
 | 349 | [Intersection of Two Arrays](../Array/0349-intersection-of-two-arrays/README.md) | Easy | Solved | 1 | javascript | 2025-12-16 |
 | 500 | [Keyboard Row](../Array/0500-keyboard-row/README.md) | Easy | Solved | 1 | javascript | 2025-12-04 |
