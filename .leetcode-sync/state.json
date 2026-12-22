@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2222555980,
+  "synced_through": 2222728798,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -756,10 +756,11 @@
       "topic": "Array",
       "dir": "Array/0015-3sum",
       "first_attempt_at": 1775663774,
-      "last_attempt_at": 1775667074,
+      "last_attempt_at": 1797956013,
       "solved_at": 1775667074,
       "languages": {
-        "javascript": {"file":"solution.js","id":1972796542,"status":"Accepted","lang":"javascript","timestamp":1775667074,"runtime":"49 ms","memory":"73.1 MB"}
+        "javascript": {"file":"solution.js","id":1972796542,"status":"Accepted","lang":"javascript","timestamp":1775667074,"runtime":"49 ms","memory":"73.1 MB"},
+        "python3": {"file":"solution.py","id":2222728798,"status":"Accepted","lang":"python3","timestamp":1797956013,"runtime":"632 ms","memory":"22.2 MB"}
       },
       "submissions": [
         {"id":1972738288,"status":"Wrong Answer","lang":"javascript","timestamp":1775663774,"runtime":null,"memory":null},
@@ -769,7 +770,8 @@
         {"id":1972742730,"status":"Time Limit Exceeded","lang":"javascript","timestamp":1775664035,"runtime":null,"memory":null},
         {"id":1972790556,"status":"Wrong Answer","lang":"javascript","timestamp":1775666746,"runtime":null,"memory":null},
         {"id":1972795316,"status":"Wrong Answer","lang":"javascript","timestamp":1775667002,"runtime":null,"memory":null},
-        {"id":1972796542,"status":"Accepted","lang":"javascript","timestamp":1775667074,"runtime":"49 ms","memory":"73.1 MB"}
+        {"id":1972796542,"status":"Accepted","lang":"javascript","timestamp":1775667074,"runtime":"49 ms","memory":"73.1 MB"},
+        {"id":2222728798,"status":"Accepted","lang":"python3","timestamp":1797956013,"runtime":"632 ms","memory":"22.2 MB"}
       ]
     },
     "best-time-to-buy-and-sell-stock": {

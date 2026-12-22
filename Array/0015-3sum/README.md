@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 8 | 2026-04-08 | 2026-04-08 |
+| Medium | Solved | 9 | 2026-04-08 | 2026-04-08 |
 
 **Topics:** Array, Two Pointers, Sorting
 
@@ -13,11 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 49 ms | 73.1 MB | 2026-04-08 |
+| [python3](solution.py) | Accepted | 632 ms | 22.2 MB | 2026-12-22 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | Accepted | python3 | 632 ms | 22.2 MB |
 | 2026-04-08 | Accepted | javascript | 49 ms | 73.1 MB |
 | 2026-04-08 | Wrong Answer | javascript | - | - |
 | 2026-04-08 | Wrong Answer | javascript | - | - |

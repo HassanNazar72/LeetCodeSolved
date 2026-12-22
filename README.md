@@ -29,6 +29,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-22 | [15. 3Sum](Array/0015-3sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [167. Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Accepted | python3 |
 | 2026-12-20 | [128. Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | Restrictions Failed | python3 |
@@ -43,13 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-17 | [238. Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | Accepted | python3 |
 | 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
 | 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
-| 2026-11-06 | [451. Sort Characters By Frequency](Hash-Table/0451-sort-characters-by-frequency/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 1 | 12 |
+| 2026-12 | 1 | 13 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -68,7 +68,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 9 | [Palindrome Number](Math/0009-palindrome-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-01-14 | 2026-01-14 |
 | 13 | [Roman to Integer](Hash-Table/0013-roman-to-integer/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-11-30 | 2025-11-30 |
 | 14 | [Longest Common Prefix](Array/0014-longest-common-prefix/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-09 | 2025-12-09 |
-| 15 | [3Sum](Array/0015-3sum/README.md) | [Array](Array/README.md) | Medium | Solved | 8 | 2026-04-08 | 2026-04-08 |
+| 15 | [3Sum](Array/0015-3sum/README.md) | [Array](Array/README.md) | Medium | Solved | 9 | 2026-04-08 | 2026-04-08 |
 | 20 | [Valid Parentheses](String/0020-valid-parentheses/README.md) | [String](String/README.md) | Easy | Solved | 2 | 2025-12-22 | 2025-12-22 |
 | 26 | [Remove Duplicates from Sorted Array](Array/0026-remove-duplicates-from-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-07 | 2026-01-07 |
 | 27 | [Remove Element](Array/0027-remove-element/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-08 | 2026-01-08 |
