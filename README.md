@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 44 | 43 | 1 | 32 | 11 | 0 | 2026-12-22 |
+| 45 | 44 | 1 | 33 | 11 | 0 | 2026-12-22 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 24 | 23 | 1 | 17 | 7 | 0 |
+| [Array](Array/README.md) | 25 | 24 | 1 | 18 | 7 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
 | [Math](Math/README.md) | 2 | 2 | 0 | 2 | 0 | 0 |
@@ -29,6 +29,10 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
+| 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
+| 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
+| 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Restrictions Failed | python3 |
 | 2026-12-22 | [15. 3Sum](Array/0015-3sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [167. Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Accepted | python3 |
@@ -40,16 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-20 | [1464. Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Accepted | python3 |
 | 2026-12-20 | [20. Valid Parentheses](String/0020-valid-parentheses/README.md) | Accepted | python3 |
 | 2026-12-20 | [125. Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | Accepted | python3 |
-| 2026-12-20 | [125. Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | Accepted | python3 |
-| 2026-12-17 | [238. Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | Accepted | python3 |
-| 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
-| 2026-11-06 | [791. Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 1 | 13 |
+| 2026-12 | 2 | 17 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -85,6 +85,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 238 | [Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-16 | 2026-01-16 |
 | 242 | [Valid Anagram](Hash-Table/0242-valid-anagram/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 3 | 2025-12-02 | 2025-12-02 |
 | 268 | [Missing Number](Array/0268-missing-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-04 | 2025-12-04 |
+| 283 | [Move Zeroes](Array/0283-move-zeroes/README.md) | [Array](Array/README.md) | Easy | Solved | 4 | 2026-12-22 | 2026-12-22 |
 | 344 | [Reverse String](Two-Pointers/0344-reverse-string/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 2 | 2025-11-30 | 2025-11-30 |
 | 347 | [Top K Frequent Elements](Array/0347-top-k-frequent-elements/README.md) | [Array](Array/README.md) | Medium | Solved | 4 | 2026-01-10 | 2026-01-10 |
 | 349 | [Intersection of Two Arrays](Array/0349-intersection-of-two-arrays/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-16 | 2025-12-16 |

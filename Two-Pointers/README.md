@@ -25,6 +25,7 @@ Filed under their main topic, but they use this one too.
 | 27 | [Remove Element](../Array/0027-remove-element/README.md) | Array | Easy | Solved |
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Array | Easy | Solved |
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Array | Medium | Solved |
+| 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Array | Easy | Solved |
 | 349 | [Intersection of Two Arrays](../Array/0349-intersection-of-two-arrays/README.md) | Array | Easy | Solved |
 | 977 | [Squares of a Sorted Array](../Array/0977-squares-of-a-sorted-array/README.md) | Array | Easy | Solved |
 | 2824 | [Count Pairs Whose Sum is Less than Target](../Array/2824-count-pairs-whose-sum-is-less-than-target/README.md) | Array | Easy | Attempted |
