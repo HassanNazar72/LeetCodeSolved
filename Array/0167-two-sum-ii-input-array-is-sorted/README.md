@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Medium | Solved | 4 | 2026-04-08 | 2026-04-08 |
+| Medium | Solved | 5 | 2026-04-08 | 2026-04-08 |
 
 **Topics:** Array, Two Pointers, Binary Search
 
@@ -13,11 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 2 ms | 55.7 MB | 2026-04-08 |
+| [python3](solution.py) | Accepted | 5 ms | 22.5 MB | 2026-12-22 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | Accepted | python3 | 5 ms | 22.5 MB |
 | 2026-04-08 | Accepted | javascript | 2 ms | 55.7 MB |
 | 2026-04-08 | Time Limit Exceeded | javascript | - | - |
 | 2026-04-08 | Wrong Answer | javascript | - | - |

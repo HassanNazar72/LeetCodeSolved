@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2221471603,
+  "synced_through": 2222451501,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -732,16 +732,18 @@
       "topic": "Array",
       "dir": "Array/0167-two-sum-ii-input-array-is-sorted",
       "first_attempt_at": 1775602839,
-      "last_attempt_at": 1775603977,
+      "last_attempt_at": 1797929875,
       "solved_at": 1775602839,
       "languages": {
-        "javascript": {"file":"solution.js","id":1972053523,"status":"Accepted","lang":"javascript","timestamp":1775603977,"runtime":"2 ms","memory":"55.7 MB"}
+        "javascript": {"file":"solution.js","id":1972053523,"status":"Accepted","lang":"javascript","timestamp":1775603977,"runtime":"2 ms","memory":"55.7 MB"},
+        "python3": {"file":"solution.py","id":2222451501,"status":"Accepted","lang":"python3","timestamp":1797929875,"runtime":"5 ms","memory":"22.5 MB"}
       },
       "submissions": [
         {"id":1972047818,"status":"Accepted","lang":"javascript","timestamp":1775602839,"runtime":null,"memory":null},
         {"id":1972050357,"status":"Wrong Answer","lang":"javascript","timestamp":1775603333,"runtime":null,"memory":null},
         {"id":1972051869,"status":"Time Limit Exceeded","lang":"javascript","timestamp":1775603639,"runtime":null,"memory":null},
-        {"id":1972053523,"status":"Accepted","lang":"javascript","timestamp":1775603977,"runtime":"2 ms","memory":"55.7 MB"}
+        {"id":1972053523,"status":"Accepted","lang":"javascript","timestamp":1775603977,"runtime":"2 ms","memory":"55.7 MB"},
+        {"id":2222451501,"status":"Accepted","lang":"python3","timestamp":1797929875,"runtime":"5 ms","memory":"22.5 MB"}
       ]
     },
     "3sum": {
