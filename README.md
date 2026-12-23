@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 45 | 44 | 1 | 33 | 11 | 0 | 2026-12-22 |
+| 46 | 45 | 1 | 33 | 12 | 0 | 2026-12-23 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 25 | 24 | 1 | 18 | 7 | 0 |
+| [Array](Array/README.md) | 26 | 25 | 1 | 18 | 8 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
 | [Math](Math/README.md) | 2 | 2 | 0 | 2 | 0 | 0 |
@@ -29,6 +29,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-23 | [11. Container With Most Water](Array/0011-container-with-most-water/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
@@ -43,13 +44,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
 | 2026-12-20 | [1464. Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Accepted | python3 |
-| 2026-12-20 | [20. Valid Parentheses](String/0020-valid-parentheses/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 2 | 18 |
+| 2026-12 | 3 | 19 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -66,6 +66,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1 | [Two Sum](Array/0001-two-sum/README.md) | [Array](Array/README.md) | Easy | Solved | 14 | 2024-06-19 | 2024-06-19 |
 | 3 | [Longest Substring Without Repeating Characters](Hash-Table/0003-longest-substring-without-repeating-characters/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-04-06 | 2026-04-06 |
 | 9 | [Palindrome Number](Math/0009-palindrome-number/README.md) | [Math](Math/README.md) | Easy | Solved | 1 | 2026-01-14 | 2026-01-14 |
+| 11 | [Container With Most Water](Array/0011-container-with-most-water/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 13 | [Roman to Integer](Hash-Table/0013-roman-to-integer/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-11-30 | 2025-11-30 |
 | 14 | [Longest Common Prefix](Array/0014-longest-common-prefix/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-09 | 2025-12-09 |
 | 15 | [3Sum](Array/0015-3sum/README.md) | [Array](Array/README.md) | Medium | Solved | 9 | 2026-04-08 | 2026-04-08 |
