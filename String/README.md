@@ -4,12 +4,13 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 2 | 2 | 0 | 2 | 0 | 0 |
+| 3 | 3 | 0 | 3 | 0 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
 | 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | Easy | Solved | 2 | javascript, python3 | 2025-12-22 |
 | 58 | [Length of Last Word](../String/0058-length-of-last-word/README.md) | Easy | Solved | 3 | javascript, python3 | 2025-12-04 |
+| 1047 | [Remove All Adjacent Duplicates In String](../String/1047-remove-all-adjacent-duplicates-in-string/README.md) | Easy | Solved | 1 | python3 | 2026-12-24 |
 
 ## Also tagged String
 

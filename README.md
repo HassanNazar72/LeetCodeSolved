@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 47 | 46 | 1 | 33 | 13 | 0 | 2026-12-23 |
+| 48 | 47 | 1 | 34 | 13 | 0 | 2026-12-24 |
 
 ## Topics
 
@@ -13,8 +13,8 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Array](Array/README.md) | 26 | 25 | 1 | 18 | 8 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
+| [String](String/README.md) | 3 | 3 | 0 | 3 | 0 | 0 |
 | [Math](Math/README.md) | 2 | 2 | 0 | 2 | 0 | 0 |
-| [String](String/README.md) | 2 | 2 | 0 | 2 | 0 | 0 |
 | [Bit Manipulation](Bit-Manipulation/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Database](Database/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Other](Other/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
@@ -30,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-24 | [1047. Remove All Adjacent Duplicates In String](String/1047-remove-all-adjacent-duplicates-in-string/README.md) | Accepted | python3 |
 | 2026-12-23 | [155. Min Stack](Stack/0155-min-stack/README.md) | Accepted | python3 |
 | 2026-12-23 | [11. Container With Most Water](Array/0011-container-with-most-water/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
@@ -44,13 +45,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Accepted | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Wrong Answer | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
-| 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 4 | 20 |
+| 2026-12 | 5 | 21 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -103,6 +103,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 680 | [Valid Palindrome II](Two-Pointers/0680-valid-palindrome-ii/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 2 | 2026-04-09 | 2026-04-09 |
 | 791 | [Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-11-06 | 2026-11-06 |
 | 977 | [Squares of a Sorted Array](Array/0977-squares-of-a-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 7 | 2026-04-07 | 2026-04-07 |
+| 1047 | [Remove All Adjacent Duplicates In String](String/1047-remove-all-adjacent-duplicates-in-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-12-24 | 2026-12-24 |
 | 1051 | [Height Checker](Array/1051-height-checker/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2025-12-17 | 2025-12-17 |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](Array/1365-how-many-numbers-are-smaller-than-the-current-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-14 | 2025-12-14 |
 | 1464 | [Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-20 | 2026-12-20 |

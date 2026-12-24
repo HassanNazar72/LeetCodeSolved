@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2223351775,
+  "synced_through": 2224223828,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -948,6 +948,24 @@
       },
       "submissions": [
         {"id":2223351775,"status":"Accepted","lang":"python3","timestamp":1798035269,"runtime":"248 ms","memory":"32.2 MB"}
+      ]
+    },
+    "remove-all-adjacent-duplicates-in-string": {
+      "id": "1047",
+      "title": "Remove All Adjacent Duplicates In String",
+      "slug": "remove-all-adjacent-duplicates-in-string",
+      "difficulty": "Easy",
+      "tags": ["String","Stack"],
+      "topic": "String",
+      "dir": "String/1047-remove-all-adjacent-duplicates-in-string",
+      "first_attempt_at": 1798142407,
+      "last_attempt_at": 1798142407,
+      "solved_at": 1798142407,
+      "languages": {
+        "python3": {"file":"solution.py","id":2224223828,"status":"Accepted","lang":"python3","timestamp":1798142407,"runtime":"22 ms","memory":"20 MB"}
+      },
+      "submissions": [
+        {"id":2224223828,"status":"Accepted","lang":"python3","timestamp":1798142407,"runtime":"22 ms","memory":"20 MB"}
       ]
     }
   }
