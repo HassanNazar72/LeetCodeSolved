@@ -4,7 +4,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 46 | 45 | 1 | 33 | 12 | 0 | 2026-12-23 |
+| 47 | 46 | 1 | 33 | 13 | 0 | 2026-12-23 |
 
 ## Topics
 
@@ -18,6 +18,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | [Bit Manipulation](Bit-Manipulation/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Database](Database/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Other](Other/README.md) | 1 | 1 | 0 | 1 | 0 | 0 |
+| [Stack](Stack/README.md) | 1 | 1 | 0 | 0 | 1 | 0 |
 
 ## Not solved yet
 
@@ -29,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-23 | [155. Min Stack](Stack/0155-min-stack/README.md) | Accepted | python3 |
 | 2026-12-23 | [11. Container With Most Water](Array/0011-container-with-most-water/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
@@ -43,13 +45,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Wrong Answer | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
-| 2026-12-20 | [1464. Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 3 | 19 |
+| 2026-12 | 4 | 20 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -81,6 +82,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 121 | [Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | [Array](Array/README.md) | Easy | Solved | 5 | 2026-04-08 | 2026-04-08 |
 | 125 | [Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 6 | 2026-01-15 | 2026-01-15 |
 | 128 | [Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-25 | 2026-01-25 |
+| 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 167 | [Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | [Array](Array/README.md) | Medium | Solved | 5 | 2026-04-08 | 2026-04-08 |
 | 217 | [Contains Duplicate](Array/0217-contains-duplicate/README.md) | [Array](Array/README.md) | Easy | Solved | 9 | 2025-12-02 | 2025-12-02 |
 | 238 | [Product of Array Except Self](Array/0238-product-of-array-except-self/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-16 | 2026-01-16 |

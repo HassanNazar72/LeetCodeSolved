@@ -1,0 +1,19 @@
+# Stack
+
+[All topics](../README.md)
+
+| Problems | Solved | Attempted | Easy | Medium | Hard |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 0 | 0 | 1 | 0 |
+
+| # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
+| --- | --- | --- | --- | --- | --- | --- |
+| 155 | [Min Stack](../Stack/0155-min-stack/README.md) | Medium | Solved | 1 | python3 | 2026-12-23 |
+
+## Also tagged Stack
+
+Filed under their main topic, but they use this one too.
+
+| # | Problem | Filed under | Difficulty | Status |
+| --- | --- | --- | --- | --- |
+| 20 | [Valid Parentheses](../String/0020-valid-parentheses/README.md) | String | Easy | Solved |
