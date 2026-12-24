@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 26 | 25 | 1 | 18 | 8 | 0 |
+| 27 | 26 | 1 | 18 | 9 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | 88 | [Merge Sorted Array](../Array/0088-merge-sorted-array/README.md) | Easy | Solved | 1 | javascript | 2026-01-28 |
 | 121 | [Best Time to Buy and Sell Stock](../Array/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Solved | 5 | javascript, python3 | 2026-04-08 |
 | 128 | [Longest Consecutive Sequence](../Array/0128-longest-consecutive-sequence/README.md) | Medium | Solved | 3 | javascript, python3 | 2026-01-25 |
+| 150 | [Evaluate Reverse Polish Notation](../Array/0150-evaluate-reverse-polish-notation/README.md) | Medium | Solved | 1 | python3 | 2026-12-24 |
 | 167 | [Two Sum II - Input Array Is Sorted](../Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Medium | Solved | 5 | javascript, python3 | 2026-04-08 |
 | 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 9 | javascript, python3 | 2025-12-02 |
 | 238 | [Product of Array Except Self](../Array/0238-product-of-array-except-self/README.md) | Medium | Solved | 3 | javascript, python3 | 2026-01-16 |

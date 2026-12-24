@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 48 | 47 | 1 | 34 | 13 | 0 | 2026-12-24 |
+| 49 | 48 | 1 | 34 | 14 | 0 | 2026-12-24 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 26 | 25 | 1 | 18 | 8 | 0 |
+| [Array](Array/README.md) | 27 | 26 | 1 | 18 | 9 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
 | [String](String/README.md) | 3 | 3 | 0 | 3 | 0 | 0 |
@@ -30,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-24 | [150. Evaluate Reverse Polish Notation](Array/0150-evaluate-reverse-polish-notation/README.md) | Accepted | python3 |
 | 2026-12-24 | [1047. Remove All Adjacent Duplicates In String](String/1047-remove-all-adjacent-duplicates-in-string/README.md) | Accepted | python3 |
 | 2026-12-23 | [155. Min Stack](Stack/0155-min-stack/README.md) | Accepted | python3 |
 | 2026-12-23 | [11. Container With Most Water](Array/0011-container-with-most-water/README.md) | Accepted | python3 |
@@ -44,13 +45,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-20 | [128. Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | Restrictions Failed | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Accepted | python3 |
 | 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Wrong Answer | python3 |
-| 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Runtime Error | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 5 | 21 |
+| 2026-12 | 6 | 22 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -82,6 +82,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 121 | [Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | [Array](Array/README.md) | Easy | Solved | 5 | 2026-04-08 | 2026-04-08 |
 | 125 | [Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 6 | 2026-01-15 | 2026-01-15 |
 | 128 | [Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-25 | 2026-01-25 |
+| 150 | [Evaluate Reverse Polish Notation](Array/0150-evaluate-reverse-polish-notation/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-24 | 2026-12-24 |
 | 155 | [Min Stack](Stack/0155-min-stack/README.md) | [Stack](Stack/README.md) | Medium | Solved | 1 | 2026-12-23 | 2026-12-23 |
 | 167 | [Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | [Array](Array/README.md) | Medium | Solved | 5 | 2026-04-08 | 2026-04-08 |
 | 217 | [Contains Duplicate](Array/0217-contains-duplicate/README.md) | [Array](Array/README.md) | Easy | Solved | 9 | 2025-12-02 | 2025-12-02 |

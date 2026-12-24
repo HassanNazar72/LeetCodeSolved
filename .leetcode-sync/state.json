@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224223828,
+  "synced_through": 2224245169,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -966,6 +966,24 @@
       },
       "submissions": [
         {"id":2224223828,"status":"Accepted","lang":"python3","timestamp":1798142407,"runtime":"22 ms","memory":"20 MB"}
+      ]
+    },
+    "evaluate-reverse-polish-notation": {
+      "id": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "slug": "evaluate-reverse-polish-notation",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Stack"],
+      "topic": "Array",
+      "dir": "Array/0150-evaluate-reverse-polish-notation",
+      "first_attempt_at": 1798147715,
+      "last_attempt_at": 1798147715,
+      "solved_at": 1798147715,
+      "languages": {
+        "python3": {"file":"solution.py","id":2224245169,"status":"Accepted","lang":"python3","timestamp":1798147715,"runtime":"1 ms","memory":"20.6 MB"}
+      },
+      "submissions": [
+        {"id":2224245169,"status":"Accepted","lang":"python3","timestamp":1798147715,"runtime":"1 ms","memory":"20.6 MB"}
       ]
     }
   }
