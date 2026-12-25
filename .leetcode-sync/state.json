@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224245169,
+  "synced_through": 2224797280,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -984,6 +984,24 @@
       },
       "submissions": [
         {"id":2224245169,"status":"Accepted","lang":"python3","timestamp":1798147715,"runtime":"1 ms","memory":"20.6 MB"}
+      ]
+    },
+    "baseball-game": {
+      "id": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "difficulty": "Easy",
+      "tags": ["Array","Stack","Simulation"],
+      "topic": "Array",
+      "dir": "Array/0682-baseball-game",
+      "first_attempt_at": 1798230010,
+      "last_attempt_at": 1798230010,
+      "solved_at": 1798230010,
+      "languages": {
+        "python3": {"file":"solution.py","id":2224797280,"status":"Accepted","lang":"python3","timestamp":1798230010,"runtime":"0 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":2224797280,"status":"Accepted","lang":"python3","timestamp":1798230010,"runtime":"0 ms","memory":"19.5 MB"}
       ]
     }
   }

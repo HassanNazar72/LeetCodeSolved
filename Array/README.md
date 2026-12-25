@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 27 | 26 | 1 | 18 | 9 | 0 |
+| 28 | 27 | 1 | 19 | 9 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | 347 | [Top K Frequent Elements](../Array/0347-top-k-frequent-elements/README.md) | Medium | Solved | 4 | javascript, python3 | 2026-01-10 |
 | 349 | [Intersection of Two Arrays](../Array/0349-intersection-of-two-arrays/README.md) | Easy | Solved | 1 | javascript | 2025-12-16 |
 | 500 | [Keyboard Row](../Array/0500-keyboard-row/README.md) | Easy | Solved | 1 | javascript | 2025-12-04 |
+| 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Easy | Solved | 1 | python3 | 2026-12-25 |
 | 977 | [Squares of a Sorted Array](../Array/0977-squares-of-a-sorted-array/README.md) | Easy | Solved | 7 | javascript | 2026-04-07 |
 | 1051 | [Height Checker](../Array/1051-height-checker/README.md) | Easy | Solved | 3 | javascript | 2025-12-17 |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](../Array/1365-how-many-numbers-are-smaller-than-the-current-number/README.md) | Easy | Solved | 1 | javascript | 2025-12-14 |
