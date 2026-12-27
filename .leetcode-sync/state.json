@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2224797280,
+  "synced_through": 2226206804,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -1002,6 +1002,24 @@
       },
       "submissions": [
         {"id":2224797280,"status":"Accepted","lang":"python3","timestamp":1798230010,"runtime":"0 ms","memory":"19.5 MB"}
+      ]
+    },
+    "daily-temperatures": {
+      "id": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "difficulty": "Medium",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0739-daily-temperatures",
+      "first_attempt_at": 1798405822,
+      "last_attempt_at": 1798405822,
+      "solved_at": 1798405822,
+      "languages": {
+        "python3": {"file":"solution.py","id":2226206804,"status":"Accepted","lang":"python3","timestamp":1798405822,"runtime":"170 ms","memory":"28.7 MB"}
+      },
+      "submissions": [
+        {"id":2226206804,"status":"Accepted","lang":"python3","timestamp":1798405822,"runtime":"170 ms","memory":"28.7 MB"}
       ]
     }
   }

@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 50 | 49 | 1 | 35 | 14 | 0 | 2026-12-25 |
+| 51 | 50 | 1 | 35 | 15 | 0 | 2026-12-27 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 28 | 27 | 1 | 19 | 9 | 0 |
+| [Array](Array/README.md) | 29 | 28 | 1 | 19 | 10 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
 | [String](String/README.md) | 3 | 3 | 0 | 3 | 0 | 0 |
@@ -30,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-27 | [739. Daily Temperatures](Array/0739-daily-temperatures/README.md) | Accepted | python3 |
 | 2026-12-25 | [682. Baseball Game](Array/0682-baseball-game/README.md) | Accepted | python3 |
 | 2026-12-24 | [150. Evaluate Reverse Polish Notation](Array/0150-evaluate-reverse-polish-notation/README.md) | Accepted | python3 |
 | 2026-12-24 | [1047. Remove All Adjacent Duplicates In String](String/1047-remove-all-adjacent-duplicates-in-string/README.md) | Accepted | python3 |
@@ -44,13 +45,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-22 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [167. Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Accepted | python3 |
 | 2026-12-20 | [128. Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | Restrictions Failed | python3 |
-| 2026-12-20 | [36. Valid Sudoku](Array/0036-valid-sudoku/README.md) | Accepted | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 7 | 23 |
+| 2026-12 | 8 | 24 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -103,6 +103,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 627 | [Swap Sex of Employees](Database/0627-swap-sex-of-employees/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2025-12-12 | 2025-12-12 |
 | 680 | [Valid Palindrome II](Two-Pointers/0680-valid-palindrome-ii/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 2 | 2026-04-09 | 2026-04-09 |
 | 682 | [Baseball Game](Array/0682-baseball-game/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-25 | 2026-12-25 |
+| 739 | [Daily Temperatures](Array/0739-daily-temperatures/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-27 | 2026-12-27 |
 | 791 | [Custom Sort String](Hash-Table/0791-custom-sort-string/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-11-06 | 2026-11-06 |
 | 977 | [Squares of a Sorted Array](Array/0977-squares-of-a-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 7 | 2026-04-07 | 2026-04-07 |
 | 1047 | [Remove All Adjacent Duplicates In String](String/1047-remove-all-adjacent-duplicates-in-string/README.md) | [String](String/README.md) | Easy | Solved | 1 | 2026-12-24 | 2026-12-24 |
