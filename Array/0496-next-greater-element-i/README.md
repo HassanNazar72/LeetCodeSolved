@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 1 | 2026-12-30 | 2026-12-30 |
+| Easy | Solved | 4 | 2026-12-30 | 2026-12-30 |
 
 **Topics:** Array, Hash Table, Stack, Monotonic Stack
 
@@ -12,12 +12,15 @@
 
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
-| [python3](solution.py) | Accepted | 21 ms | 19.3 MB | 2026-12-30 |
+| [python3](solution.py) | Accepted | 0 ms | 19.6 MB | 2026-12-30 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | Accepted | python3 | 0 ms | 19.6 MB |
+| 2026-12-30 | Wrong Answer | python3 | - | - |
+| 2026-12-30 | Runtime Error | python3 | - | - |
 | 2026-12-30 | Accepted | python3 | 21 ms | 19.3 MB |
 
 ## Problem

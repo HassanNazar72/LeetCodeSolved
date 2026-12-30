@@ -1,16 +1,19 @@
 class Solution:
     def nextGreaterElement(self, nums1: List[int], nums2: List[int]) -> List[int]:
-        ans = [-1] * len(nums1)
+        stack = []
+        next_greater = {}
 
-        for i in range(len(nums1)):
-            # Find the index of nums1[i] inside nums2
-            start_index = nums2.index(nums1[i])
-    
-            # Start checking from index + 1 to the right
-            for j in range(start_index + 1, len(nums2)):
-                if nums2[j] > nums1[i]:
-                    ans[i] = nums2[j]
-                    break  # stop at the FIRST greater element
-    
+        for num in nums2:
+            while len(stack) > 0 and num > stack[-1]:
+                smallernumber = stack.pop()
+                next_greater[smallernumber] = num
+            stack.append(num)
+        ans = []
+        for num in nums1:
+            if num in next_greater:
+                ans.append(next_greater[num])
+            else:
+                ans.append(-1)
         return ans
+
         

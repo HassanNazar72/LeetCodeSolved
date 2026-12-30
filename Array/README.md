@@ -27,7 +27,7 @@
 | 283 | [Move Zeroes](../Array/0283-move-zeroes/README.md) | Easy | Solved | 5 | python3 | 2026-12-22 |
 | 347 | [Top K Frequent Elements](../Array/0347-top-k-frequent-elements/README.md) | Medium | Solved | 4 | javascript, python3 | 2026-01-10 |
 | 349 | [Intersection of Two Arrays](../Array/0349-intersection-of-two-arrays/README.md) | Easy | Solved | 1 | javascript | 2025-12-16 |
-| 496 | [Next Greater Element I](../Array/0496-next-greater-element-i/README.md) | Easy | Solved | 1 | python3 | 2026-12-30 |
+| 496 | [Next Greater Element I](../Array/0496-next-greater-element-i/README.md) | Easy | Solved | 4 | python3 | 2026-12-30 |
 | 500 | [Keyboard Row](../Array/0500-keyboard-row/README.md) | Easy | Solved | 1 | javascript | 2025-12-04 |
 | 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Easy | Solved | 1 | python3 | 2026-12-25 |
 | 739 | [Daily Temperatures](../Array/0739-daily-temperatures/README.md) | Medium | Solved | 1 | python3 | 2026-12-27 |
