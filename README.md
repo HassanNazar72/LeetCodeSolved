@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 51 | 50 | 1 | 35 | 15 | 0 | 2026-12-27 |
+| 52 | 51 | 1 | 36 | 15 | 0 | 2026-12-30 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 29 | 28 | 1 | 19 | 10 | 0 |
+| [Array](Array/README.md) | 30 | 29 | 1 | 20 | 10 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
 | [String](String/README.md) | 3 | 3 | 0 | 3 | 0 | 0 |
@@ -30,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-30 | [496. Next Greater Element I](Array/0496-next-greater-element-i/README.md) | Accepted | python3 |
 | 2026-12-27 | [739. Daily Temperatures](Array/0739-daily-temperatures/README.md) | Accepted | python3 |
 | 2026-12-25 | [682. Baseball Game](Array/0682-baseball-game/README.md) | Accepted | python3 |
 | 2026-12-24 | [150. Evaluate Reverse Polish Notation](Array/0150-evaluate-reverse-polish-notation/README.md) | Accepted | python3 |
@@ -44,13 +45,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-22 | [15. 3Sum](Array/0015-3sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [1. Two Sum](Array/0001-two-sum/README.md) | Accepted | python3 |
 | 2026-12-22 | [167. Two Sum II - Input Array Is Sorted](Array/0167-two-sum-ii-input-array-is-sorted/README.md) | Accepted | python3 |
-| 2026-12-20 | [128. Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | Restrictions Failed | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 8 | 24 |
+| 2026-12 | 9 | 25 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -98,6 +98,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 438 | [Find All Anagrams in a String](Hash-Table/0438-find-all-anagrams-in-a-string/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 2 | 2026-04-07 | 2026-04-07 |
 | 451 | [Sort Characters By Frequency](Hash-Table/0451-sort-characters-by-frequency/README.md) | [Hash Table](Hash-Table/README.md) | Medium | Solved | 1 | 2026-11-06 | 2026-11-06 |
 | 461 | [Hamming Distance](Bit-Manipulation/0461-hamming-distance/README.md) | [Bit Manipulation](Bit-Manipulation/README.md) | Easy | Solved | 1 | 2025-12-07 | 2025-12-07 |
+| 496 | [Next Greater Element I](Array/0496-next-greater-element-i/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-30 | 2026-12-30 |
 | 500 | [Keyboard Row](Array/0500-keyboard-row/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-04 | 2025-12-04 |
 | 541 | [Reverse String II](Two-Pointers/0541-reverse-string-ii/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 1 | 2025-11-30 | 2025-11-30 |
 | 627 | [Swap Sex of Employees](Database/0627-swap-sex-of-employees/README.md) | [Database](Database/README.md) | Easy | Solved | 2 | 2025-12-12 | 2025-12-12 |

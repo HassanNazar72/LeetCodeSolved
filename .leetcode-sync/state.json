@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2226206804,
+  "synced_through": 2227774422,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -1020,6 +1020,24 @@
       },
       "submissions": [
         {"id":2226206804,"status":"Accepted","lang":"python3","timestamp":1798405822,"runtime":"170 ms","memory":"28.7 MB"}
+      ]
+    },
+    "next-greater-element-i": {
+      "id": "496",
+      "title": "Next Greater Element I",
+      "slug": "next-greater-element-i",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/0496-next-greater-element-i",
+      "first_attempt_at": 1798593310,
+      "last_attempt_at": 1798593310,
+      "solved_at": 1798593310,
+      "languages": {
+        "python3": {"file":"solution.py","id":2227774422,"status":"Accepted","lang":"python3","timestamp":1798593310,"runtime":"21 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2227774422,"status":"Accepted","lang":"python3","timestamp":1798593310,"runtime":"21 ms","memory":"19.3 MB"}
       ]
     }
   }
