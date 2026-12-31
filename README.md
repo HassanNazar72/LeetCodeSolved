@@ -30,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-31 | [121. Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | Accepted | python3 |
 | 2026-12-31 | [1475. Final Prices With a Special Discount in a Shop](Array/1475-final-prices-with-a-special-discount-in-a-shop/README.md) | Accepted | python3 |
 | 2026-12-30 | [496. Next Greater Element I](Array/0496-next-greater-element-i/README.md) | Accepted | python3 |
 | 2026-12-30 | [496. Next Greater Element I](Array/0496-next-greater-element-i/README.md) | Wrong Answer | python3 |
@@ -44,13 +45,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
-| 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 10 | 29 |
+| 2026-12 | 10 | 30 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -79,7 +79,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 49 | [Group Anagrams](Array/0049-group-anagrams/README.md) | [Array](Array/README.md) | Medium | Solved | 6 | 2025-12-03 | 2025-12-03 |
 | 58 | [Length of Last Word](String/0058-length-of-last-word/README.md) | [String](String/README.md) | Easy | Solved | 3 | 2025-12-04 | 2025-12-04 |
 | 88 | [Merge Sorted Array](Array/0088-merge-sorted-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-01-28 | 2026-01-28 |
-| 121 | [Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | [Array](Array/README.md) | Easy | Solved | 5 | 2026-04-08 | 2026-04-08 |
+| 121 | [Best Time to Buy and Sell Stock](Array/0121-best-time-to-buy-and-sell-stock/README.md) | [Array](Array/README.md) | Easy | Solved | 6 | 2026-04-08 | 2026-04-08 |
 | 125 | [Valid Palindrome](Two-Pointers/0125-valid-palindrome/README.md) | [Two Pointers](Two-Pointers/README.md) | Easy | Solved | 6 | 2026-01-15 | 2026-01-15 |
 | 128 | [Longest Consecutive Sequence](Array/0128-longest-consecutive-sequence/README.md) | [Array](Array/README.md) | Medium | Solved | 3 | 2026-01-25 | 2026-01-25 |
 | 150 | [Evaluate Reverse Polish Notation](Array/0150-evaluate-reverse-polish-notation/README.md) | [Array](Array/README.md) | Medium | Solved | 1 | 2026-12-24 | 2026-12-24 |

@@ -4,7 +4,7 @@
 
 | Difficulty | Status | Submissions | First tried | Solved on |
 | --- | --- | --- | --- | --- |
-| Easy | Solved | 5 | 2026-04-08 | 2026-04-08 |
+| Easy | Solved | 6 | 2026-04-08 | 2026-04-08 |
 
 **Topics:** Array, Dynamic Programming
 
@@ -13,12 +13,13 @@
 | Language | Result | Runtime | Memory | Date |
 | --- | --- | --- | --- | --- |
 | [javascript](solution.js) | Accepted | 4 ms | 65 MB | 2026-04-08 |
-| [python3](solution.py) | Accepted | 54 ms | 28.6 MB | 2026-10-02 |
+| [python3](solution.py) | Accepted | 72 ms | 28.9 MB | 2026-12-31 |
 
 ## Submission history
 
 | Date | Result | Language | Runtime | Memory |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | Accepted | python3 | 72 ms | 28.9 MB |
 | 2026-10-02 | Accepted | python3 | 54 ms | 28.6 MB |
 | 2026-04-08 | Accepted | javascript | 4 ms | 65 MB |
 | 2026-04-08 | Wrong Answer | javascript | - | - |
