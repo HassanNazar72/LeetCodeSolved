@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 2228244553,
+  "synced_through": 2228501214,
   "problems": {
     "two-sum": {
       "id": "1",
@@ -1041,6 +1041,24 @@
         {"id":2228241905,"status":"Runtime Error","lang":"python3","timestamp":1798642620,"runtime":null,"memory":null},
         {"id":2228242178,"status":"Wrong Answer","lang":"python3","timestamp":1798642643,"runtime":null,"memory":null},
         {"id":2228244553,"status":"Accepted","lang":"python3","timestamp":1798642866,"runtime":"0 ms","memory":"19.6 MB"}
+      ]
+    },
+    "final-prices-with-a-special-discount-in-a-shop": {
+      "id": "1475",
+      "title": "Final Prices With a Special Discount in a Shop",
+      "slug": "final-prices-with-a-special-discount-in-a-shop",
+      "difficulty": "Easy",
+      "tags": ["Array","Stack","Monotonic Stack"],
+      "topic": "Array",
+      "dir": "Array/1475-final-prices-with-a-special-discount-in-a-shop",
+      "first_attempt_at": 1798676161,
+      "last_attempt_at": 1798676161,
+      "solved_at": 1798676161,
+      "languages": {
+        "python3": {"file":"solution.py","id":2228501214,"status":"Accepted","lang":"python3","timestamp":1798676161,"runtime":"0 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":2228501214,"status":"Accepted","lang":"python3","timestamp":1798676161,"runtime":"0 ms","memory":"19.5 MB"}
       ]
     }
   }

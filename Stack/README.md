@@ -22,3 +22,4 @@ Filed under their main topic, but they use this one too.
 | 682 | [Baseball Game](../Array/0682-baseball-game/README.md) | Array | Easy | Solved |
 | 739 | [Daily Temperatures](../Array/0739-daily-temperatures/README.md) | Array | Medium | Solved |
 | 1047 | [Remove All Adjacent Duplicates In String](../String/1047-remove-all-adjacent-duplicates-in-string/README.md) | String | Easy | Solved |
+| 1475 | [Final Prices With a Special Discount in a Shop](../Array/1475-final-prices-with-a-special-discount-in-a-shop/README.md) | Array | Easy | Solved |

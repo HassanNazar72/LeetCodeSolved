@@ -4,13 +4,13 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Problems | Solved | Attempted | Easy solved | Medium solved | Hard solved | Last activity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 52 | 51 | 1 | 36 | 15 | 0 | 2026-12-30 |
+| 53 | 52 | 1 | 37 | 15 | 0 | 2026-12-31 |
 
 ## Topics
 
 | Topic | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Array](Array/README.md) | 30 | 29 | 1 | 20 | 10 | 0 |
+| [Array](Array/README.md) | 31 | 30 | 1 | 21 | 10 | 0 |
 | [Hash Table](Hash-Table/README.md) | 8 | 8 | 0 | 4 | 4 | 0 |
 | [Two Pointers](Two-Pointers/README.md) | 5 | 5 | 0 | 5 | 0 | 0 |
 | [String](String/README.md) | 3 | 3 | 0 | 3 | 0 | 0 |
@@ -30,6 +30,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 
 | Date | Problem | Result | Language |
 | --- | --- | --- | --- |
+| 2026-12-31 | [1475. Final Prices With a Special Discount in a Shop](Array/1475-final-prices-with-a-special-discount-in-a-shop/README.md) | Accepted | python3 |
 | 2026-12-30 | [496. Next Greater Element I](Array/0496-next-greater-element-i/README.md) | Accepted | python3 |
 | 2026-12-30 | [496. Next Greater Element I](Array/0496-next-greater-element-i/README.md) | Wrong Answer | python3 |
 | 2026-12-30 | [496. Next Greater Element I](Array/0496-next-greater-element-i/README.md) | Runtime Error | python3 |
@@ -44,13 +45,12 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Accepted | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
 | 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Time Limit Exceeded | python3 |
-| 2026-12-22 | [283. Move Zeroes](Array/0283-move-zeroes/README.md) | Restrictions Failed | python3 |
 
 ## Progress by month
 
 | Month | Problems solved | Submissions |
 | --- | --- | --- |
-| 2026-12 | 9 | 28 |
+| 2026-12 | 10 | 29 |
 | 2026-11 | 3 | 11 |
 | 2026-10 | 0 | 7 |
 | 2026-05 | 0 | 1 |
@@ -111,6 +111,7 @@ Every LeetCode problem I have attempted, sorted by topic. Updated automatically 
 | 1051 | [Height Checker](Array/1051-height-checker/README.md) | [Array](Array/README.md) | Easy | Solved | 3 | 2025-12-17 | 2025-12-17 |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](Array/1365-how-many-numbers-are-smaller-than-the-current-number/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-14 | 2025-12-14 |
 | 1464 | [Maximum Product of Two Elements in an Array](Array/1464-maximum-product-of-two-elements-in-an-array/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-20 | 2026-12-20 |
+| 1475 | [Final Prices With a Special Discount in a Shop](Array/1475-final-prices-with-a-special-discount-in-a-shop/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2026-12-31 | 2026-12-31 |
 | 1528 | [Shuffle String](Array/1528-shuffle-string/README.md) | [Array](Array/README.md) | Easy | Solved | 1 | 2025-12-01 | 2025-12-01 |
 | 2667 | [Create Hello World Function](Other/2667-create-hello-world-function/README.md) | [Other](Other/README.md) | Easy | Solved | 1 | 2025-12-24 | 2025-12-24 |
 | 2716 | [Minimize String Length](Hash-Table/2716-minimize-string-length/README.md) | [Hash Table](Hash-Table/README.md) | Easy | Solved | 1 | 2025-12-05 | 2025-12-05 |
